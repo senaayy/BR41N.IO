@@ -2,6 +2,8 @@
 
 Emotiv EPOC EEG kayıtlarından, deneklerin gördüğü **0–9 rakamlarını** tahmin eden bir beyin-bilgisayar arayüzü (BCI) çalışma alanı. Veri ön işleme **MNE-Python** ile, sınıflandırma **PyTorch 1D-CNN** ile yapılır; geliştirme ortamı **Docker + JupyterLab** üzerinden ayağa kalkar.
 
+Veri kaynağı: [1.2M Brain Signal Data](https://www.kaggle.com/datasets/vijayveersingh/1-2m-brain-signal-data/data) (Kaggle) — bu projede `MindBigData-EP-v1.0` altındaki `EP1.01.txt` kullanıldı.
+
 ## Sonuçlar (notebook çıktıları)
 
 500 olaylık dilimde yapılan denemelerden özet:
@@ -66,6 +68,17 @@ brain/
     └── Untitled.ipynb      # Analiz ve eğitim notebook'u
 ```
 
+
+## Veri seti
+
+| | |
+|---|---|
+| Kaynak | [1.2M Brain Signal Data](https://www.kaggle.com/datasets/vijayveersingh/1-2m-brain-signal-data/data) (Kaggle · vijayveersingh) |
+| Boyut | ~3.57 GB (tam paket) |
+| İçerik | MindBigData alt kümeleri: **EP**, IN, MU, MW |
+| Bu projede | `MindBigData-EP-v1.0` → `EP1.01.txt` (Emotiv EPOC) |
+
+İndirme: Kaggle sayfasından indirip `EP1.01.txt` dosyasını `workspace/` altına koyun (repoda yok; boyut limiti).
 
 ## Veri formatı (`EP1.01.txt`)
 
@@ -164,4 +177,4 @@ EEG (kanallar × 260)
 
 ## Lisans / veri
 
-Veri seti ve kullanım koşulları kaynağına bağlıdır; dağıtımdan önce veri sağlayıcısının lisansını kontrol edin.
+EEG verisi [Kaggle — 1.2M Brain Signal Data](https://www.kaggle.com/datasets/vijayveersingh/1-2m-brain-signal-data/data) üzerinden gelir; kullanım koşulları Kaggle / orijinal MindBigData lisansına tabidir. Veriyi dağıtmadan önce kaynak sayfasındaki lisansı kontrol edin.
