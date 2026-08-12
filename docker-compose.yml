@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  jupyter-env:
+    build: .
+    container_name: bci_jupyter
+    ports:
+      - "8888:8888"
+    volumes:
+      # Bilgisayarındaki 'workspace' klasörünü konteynerin içindeki /app/workspace ile eşitler.
+      # Veri setini bu klasörün içine atacaksın.
+      - ./workspace:/app/workspace 
+    restart: unless-stopped

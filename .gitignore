@@ -1,0 +1,19 @@
+# Büyük EEG veri seti (GitHub 100MB limitini aşıyor)
+workspace/EP1.01.txt
+workspace/*.txt
+
+# Jupyter
+.ipynb_checkpoints/
+**/__pycache__/
+*.pyc
+
+# Ortam
+.venv/
+venv/
+.env
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

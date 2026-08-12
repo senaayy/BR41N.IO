@@ -1,0 +1,11 @@
+jupyterlab
+pandas
+numpy
+mne
+torch
+torchvision
+torchaudio
+scikit-learn
+matplotlib
+
+
